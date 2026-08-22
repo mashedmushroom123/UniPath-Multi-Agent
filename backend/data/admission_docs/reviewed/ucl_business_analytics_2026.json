@@ -1,0 +1,38 @@
+[
+  {
+    "fixture_key": "ucl_ba_2026_overview",
+    "title": "University College London Business Analytics MSc programme overview",
+    "content": "UCL's Business Analytics MSc is a full-time, one-calendar-year programme based in Canary Wharf and starting in September 2026. It combines management insight with statistical, computational and analytical skills for solving business problems with data.",
+    "university": "University College London", "programme": "Business Analytics MSc",
+    "country": "United Kingdom", "degree": "Master", "intake": "2026", "document_type": "programme_overview",
+    "source_url": "https://www.ucl.ac.uk/prospective-students/graduate/taught/degrees/business-analytics-msc", "source_type": "official",
+    "retrieved_at": "2026-08-22", "language": "en"
+  },
+  {
+    "fixture_key": "ucl_ba_2026_entry",
+    "title": "University College London Business Analytics MSc entry requirements",
+    "content": "For 2026 entry, UCL typically requires an upper second-class Bachelor's degree from a UK university or an overseas qualification of equivalent standard. Applicants with a lower second-class degree can be considered when supported strongly by relevant experience. These statements describe eligibility considerations and do not guarantee admission.",
+    "university": "University College London", "programme": "Business Analytics MSc",
+    "country": "United Kingdom", "degree": "Master", "intake": "2026", "document_type": "entry_requirements",
+    "source_url": "https://www.ucl.ac.uk/prospective-students/graduate/taught/degrees/business-analytics-msc", "source_type": "official",
+    "retrieved_at": "2026-08-22", "language": "en"
+  },
+  {
+    "fixture_key": "ucl_ba_2026_language",
+    "title": "University College London Business Analytics MSc language requirements",
+    "content": "The Business Analytics MSc course page assigns UCL English language Level 2 and states that, where applicable, Level 2 must be met in one test. Applicants should consult UCL's current graduate English language page for the accepted qualifications and score definitions that apply when they submit evidence.",
+    "university": "University College London", "programme": "Business Analytics MSc",
+    "country": "United Kingdom", "degree": "Master", "intake": "2026", "document_type": "language_requirements",
+    "source_url": "https://www.ucl.ac.uk/prospective-students/graduate/taught/degrees/business-analytics-msc", "source_type": "official",
+    "retrieved_at": "2026-08-22", "language": "en"
+  },
+  {
+    "fixture_key": "ucl_ba_2026_curriculum",
+    "title": "University College London Business Analytics MSc curriculum",
+    "content": "The programme comprises six 15-credit core modules, two 15-credit optional modules and a 60-credit dissertation project, totalling 180 credits. Published compulsory content includes Business Strategy and Analytics, Marketing Analytics, Operations Analytics, Statistical Foundations, Predictive Analytics, Programming for Business Analytics and the consulting project or dissertation. UCL states that module availability is subject to change.",
+    "university": "University College London", "programme": "Business Analytics MSc",
+    "country": "United Kingdom", "degree": "Master", "intake": "2026", "document_type": "curriculum",
+    "source_url": "https://www.ucl.ac.uk/prospective-students/graduate/taught/degrees/business-analytics-msc", "source_type": "official",
+    "retrieved_at": "2026-08-22", "language": "en"
+  }
+]

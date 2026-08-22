@@ -1,0 +1,38 @@
+[
+  {
+    "fixture_key": "imperial_baai_2026_overview",
+    "title": "Imperial College London MSc Business Analytics & AI programme overview",
+    "content": "MSc Business Analytics & AI is a full-time programme delivered by Imperial Business School. The 2026 course starts in August, lasts one year, and develops computational, machine-learning and analytical capabilities for data-driven business decisions. The course page also describes an optional extended work placement route that extends study to 16 months.",
+    "university": "Imperial College London", "programme": "MSc Business Analytics & AI",
+    "country": "United Kingdom", "degree": "Master", "intake": "2026", "document_type": "programme_overview",
+    "source_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/business-analytics/", "source_type": "official",
+    "retrieved_at": "2026-08-22", "language": "en"
+  },
+  {
+    "fixture_key": "imperial_baai_2026_entry",
+    "title": "Imperial College London MSc Business Analytics & AI entry requirements",
+    "content": "For 2026 entry, the minimum academic standard is a First or 2:1 degree in a quantitative subject. The course page gives Mathematics, Statistics, Computer Science, Engineering, Physics and quantitative Economics as examples. Meeting the minimum standard does not guarantee admission.",
+    "university": "Imperial College London", "programme": "MSc Business Analytics & AI",
+    "country": "United Kingdom", "degree": "Master", "intake": "2026", "document_type": "entry_requirements",
+    "source_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/business-analytics/", "source_type": "official",
+    "retrieved_at": "2026-08-22", "language": "en"
+  },
+  {
+    "fixture_key": "imperial_baai_2026_language",
+    "title": "Imperial College London MSc Business Analytics & AI language requirements",
+    "content": "The 2026 programme requires Imperial's higher English language requirement. Applicants must use Imperial's current English-language requirements page to identify accepted qualifications and scores, and must meet the applicable requirement in a valid test or qualification.",
+    "university": "Imperial College London", "programme": "MSc Business Analytics & AI",
+    "country": "United Kingdom", "degree": "Master", "intake": "2026", "document_type": "language_requirements",
+    "source_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/business-analytics/", "source_type": "official",
+    "retrieved_at": "2026-08-22", "language": "en"
+  },
+  {
+    "fixture_key": "imperial_baai_2026_curriculum",
+    "title": "Imperial College London MSc Business Analytics & AI curriculum",
+    "content": "The published curriculum includes core modules in Data Structures and Algorithms, Deep Learning and Generative AI, Data Wrangling and Visualisation, Database Technologies, Machine Learning, Mathematics and Statistics, Optimisation and Decision Models, and Statistics and Econometrics. Students select business analytics electives and complete an approved project route. Imperial states that curriculum information is subject to change.",
+    "university": "Imperial College London", "programme": "MSc Business Analytics & AI",
+    "country": "United Kingdom", "degree": "Master", "intake": "2026", "document_type": "curriculum",
+    "source_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/business-analytics/", "source_type": "official",
+    "retrieved_at": "2026-08-22", "language": "en"
+  }
+]

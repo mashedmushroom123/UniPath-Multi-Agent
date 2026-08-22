@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-08-12T20:37:33.245898",
+  "total": 1,
+  "passed": 1,
+  "pass_rate": 1.0,
+  "avg_scores": {
+    "intent_accuracy": 1.0
+  },
+  "regressions": [],
+  "recommendations": [
+    "所有指标均达标，继续保持"
+  ],
+  "results": [
+    {
+      "test_id": "intent_recognition",
+      "passed": true,
+      "scores": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "detail": "准确率 100.0%，Macro-F1 1.000",
+      "metadata": {
+        "total": 1,
+        "correct": 1,
+        "cases": [
+          {
+            "message": "帮我比较华威和曼大的商业分析",
+            "expected": "programme_comparison",
+            "predicted": "programme_comparison",
+            "confidence": 0.9079999999999999,
+            "reasoning": "用户要求比较两所学校的同一专业，属于项目对比。"
+          }
+        ]
+      }
+    }
+  ]
+}

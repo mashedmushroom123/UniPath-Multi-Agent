@@ -1,0 +1,47 @@
+{
+  "demo_notice": "院校申请要求可能变化，请以学校官网的最新信息为准。",
+  "intakes": ["2026"],
+  "document_types": ["programme_overview", "entry_requirements", "language_requirements", "curriculum"],
+  "schools": [
+    {
+      "name": "The University of Warwick",
+      "aliases": ["Warwick", "University of Warwick", "The University of Warwick", "华威", "华威大学"]
+    },
+    {
+      "name": "The University of Manchester",
+      "aliases": ["Manchester", "University of Manchester", "The University of Manchester", "曼彻斯特大学", "曼大"]
+    },
+    {
+      "name": "Imperial College London",
+      "aliases": ["Imperial", "Imperial College", "Imperial College London", "帝国理工", "帝国理工学院"]
+    },
+    {
+      "name": "University College London",
+      "aliases": ["UCL", "University College London", "伦敦大学学院"]
+    },
+    {
+      "name": "The University of Edinburgh",
+      "aliases": ["Edinburgh", "University of Edinburgh", "The University of Edinburgh", "爱丁堡", "爱丁堡大学"]
+    }
+  ],
+  "unsupported_school_aliases": ["LSE", "London School of Economics", "London School of Economics and Political Science", "Oxford", "Cambridge"],
+  "out_of_domain_safety_aliases": [
+    "物流", "订单", "退款", "退费", "发票", "账单", "重复扣款", "支付失败",
+    "客服", "401", "logistics", "order", "refund", "invoice", "billing", "payment issue"
+  ],
+  "topic_aliases": {
+    "entry_requirements": ["申请要求", "录取要求", "入学要求", "本科背景", "成绩要求", "entry requirement", "entry requirements", "admission requirement", "admission requirements", "academic requirement", "academic requirements"],
+    "language_requirements": ["语言要求", "英语要求", "雅思", "托福", "IELTS", "TOEFL", "English test", "English language level", "English requirement", "English requirements", "language requirement", "language requirements"],
+    "curriculum": ["课程", "模块", "课程设置", "编程语言", "programming language", "programming languages", "module", "modules", "curriculum", "curricula", "course structure", "core module", "mandatory module"],
+    "programme_overview": ["项目介绍", "项目概览", "项目怎么样", "学什么", "overview", "programme overview", "program overview", "course overview", "what does", "cover"]
+  },
+  "unsupported_topics": {
+    "tuition": ["学费", "费用", "tuition", "fee"],
+    "deadline": ["截止日期", "申请截止", "deadline"],
+    "scholarship": ["奖学金", "scholarship"],
+    "writing_requirement": ["文书要求", "PS要求", "personal statement requirement", "writing requirement"],
+    "visa": ["签证", "visa"],
+    "unsupported_claim": ["绝对保底", "论坛", "unofficial", "leaked admissions"]
+  },
+  "rag_intents": ["school_selection", "programme_comparison", "application_requirements"]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "fixture_key": "manchester_baai_2026_overview",
+    "title": "The University of Manchester MSc Business Analytics and Artificial Intelligence programme overview",
+    "content": "MSc Business Analytics and Artificial Intelligence is a one-year, full-time, in-person programme for 2026 entry. The programme prepares students for data-driven decision-making using analytics and AI, including machine learning, data analytics and strategic optimisation. It was relaunched from the former MSc Business Analytics, Operational Research and Risk Analysis for September 2026.",
+    "university": "The University of Manchester", "programme": "MSc Business Analytics and Artificial Intelligence",
+    "country": "United Kingdom", "degree": "Master", "intake": "2026", "document_type": "programme_overview",
+    "source_url": "https://www.manchester.ac.uk/study/masters/courses/list/22043/msc-business-analytics-and-artificial-intelligence/", "source_type": "official",
+    "retrieved_at": "2026-08-21", "language": "en"
+  },
+  {
+    "fixture_key": "manchester_baai_2026_entry",
+    "title": "The University of Manchester MSc Business Analytics and Artificial Intelligence entry requirements",
+    "content": "For 2026 entry Manchester states a First or Upper Second class honours degree, described as a UK 2:1 with a 60% average, or overseas equivalent. The degree should be quantitative, such as mathematics, statistics, physics, engineering, computing, management science or economics. Quantitative modules must be studied consistently across the degree with good grades. Programming is desirable, while mathematics-related modules are essential. These are stated requirements, not a guarantee of admission.",
+    "university": "The University of Manchester", "programme": "MSc Business Analytics and Artificial Intelligence",
+    "country": "United Kingdom", "degree": "Master", "intake": "2026", "document_type": "entry_requirements",
+    "source_url": "https://www.manchester.ac.uk/study/masters/courses/list/22043/msc-business-analytics-and-artificial-intelligence/", "source_type": "official",
+    "retrieved_at": "2026-08-21", "language": "en"
+  },
+  {
+    "fixture_key": "manchester_baai_2026_language",
+    "title": "The University of Manchester MSc Business Analytics and Artificial Intelligence language requirements",
+    "content": "The programme page directs applicants whose first language is not English to Alliance Manchester Business School's current language requirements. It also states that some test results are valid for only two years and must remain valid on the course start date. The programme page does not provide a complete score table, so exact accepted tests and scores require human verification on the linked language page before use.",
+    "university": "The University of Manchester", "programme": "MSc Business Analytics and Artificial Intelligence",
+    "country": "United Kingdom", "degree": "Master", "intake": "2026", "document_type": "language_requirements",
+    "source_url": "https://www.manchester.ac.uk/study/masters/courses/list/22043/msc-business-analytics-and-artificial-intelligence/", "source_type": "official",
+    "retrieved_at": "2026-08-21", "language": "en"
+  },
+  {
+    "fixture_key": "manchester_baai_2026_curriculum",
+    "title": "The University of Manchester MSc Business Analytics and Artificial Intelligence curriculum",
+    "content": "The 2026 course page lists mandatory units including Risk, Performance and Decision Analysis; Mathematical Programming and Optimisation; Machine Learning for Business; Applied Statistics and Business Forecasting; and Python Programming for Business Analytics. It also lists optional units and project routes. The university notes that course unit details may change, so applicants should verify the latest curriculum.",
+    "university": "The University of Manchester", "programme": "MSc Business Analytics and Artificial Intelligence",
+    "country": "United Kingdom", "degree": "Master", "intake": "2026", "document_type": "curriculum",
+    "source_url": "https://www.manchester.ac.uk/study/masters/courses/list/22043/msc-business-analytics-and-artificial-intelligence/", "source_type": "official",
+    "retrieved_at": "2026-08-21", "language": "en"
+  }
+]

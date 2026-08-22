@@ -1,0 +1,38 @@
+[
+  {
+    "fixture_key": "warwick_baai_2026_overview",
+    "title": "The University of Warwick Business Analytics & Artificial Intelligence MSc programme overview",
+    "content": "For 2026 entry, Warwick renamed and relaunched MSc Business Analytics as MSc Business Analytics & Artificial Intelligence. The full-time course starts on 28 September 2026 and lasts one year. It covers business analytics and AI through statistical methods, optimisation, machine learning and data visualisation. Risk note: the university states that course information can change, so applicants should recheck the source page before applying.",
+    "university": "The University of Warwick", "programme": "Business Analytics & Artificial Intelligence (MSc)",
+    "country": "United Kingdom", "degree": "Master", "intake": "2026", "document_type": "programme_overview",
+    "source_url": "https://warwick.ac.uk/study/postgraduate/courses/msc-business-analytics/", "source_type": "official",
+    "retrieved_at": "2026-08-21", "language": "en"
+  },
+  {
+    "fixture_key": "warwick_baai_2026_entry",
+    "title": "The University of Warwick Business Analytics & Artificial Intelligence MSc entry requirements",
+    "content": "The stated minimum academic requirement for 2026 entry is at least a UK 2:1 undergraduate degree or equivalent. Warwick considers several degree backgrounds, including economics, business, engineering, psychology, geography, sociology and politics. Applicants must demonstrate strong undergraduate numeracy, IT and statistical ability. This is a minimum requirement and does not guarantee admission.",
+    "university": "The University of Warwick", "programme": "Business Analytics & Artificial Intelligence (MSc)",
+    "country": "United Kingdom", "degree": "Master", "intake": "2026", "document_type": "entry_requirements",
+    "source_url": "https://warwick.ac.uk/study/postgraduate/courses/msc-business-analytics/", "source_type": "official",
+    "retrieved_at": "2026-08-21", "language": "en"
+  },
+  {
+    "fixture_key": "warwick_baai_2026_language",
+    "title": "The University of Warwick Business Analytics & Artificial Intelligence MSc language requirements",
+    "content": "For 2026 entry the course uses Warwick English language Band B. The page states IELTS overall 7.0, with a maximum of two components at 6.0 or 6.5 and the remaining components at 7.0 or above. Applicants should verify accepted tests and validity rules on Warwick's current English language page before applying.",
+    "university": "The University of Warwick", "programme": "Business Analytics & Artificial Intelligence (MSc)",
+    "country": "United Kingdom", "degree": "Master", "intake": "2026", "document_type": "language_requirements",
+    "source_url": "https://warwick.ac.uk/study/postgraduate/courses/msc-business-analytics/", "source_type": "official",
+    "retrieved_at": "2026-08-21", "language": "en"
+  },
+  {
+    "fixture_key": "warwick_baai_2026_curriculum",
+    "title": "The University of Warwick Business Analytics & Artificial Intelligence MSc curriculum",
+    "content": "The course covers descriptive, predictive and prescriptive analytics, including Tableau visualisation, forecasting, data mining and optimisation. The page says students continue developing SQL, R and Python skills. Students complete four core modules and choose a specialism route; optional content can vary by year. Applicants should check the current module catalogue before enrolment.",
+    "university": "The University of Warwick", "programme": "Business Analytics & Artificial Intelligence (MSc)",
+    "country": "United Kingdom", "degree": "Master", "intake": "2026", "document_type": "curriculum",
+    "source_url": "https://warwick.ac.uk/study/postgraduate/courses/msc-business-analytics/", "source_type": "official",
+    "retrieved_at": "2026-08-21", "language": "en"
+  }
+]

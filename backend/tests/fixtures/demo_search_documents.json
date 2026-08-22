@@ -1,0 +1,37 @@
+[
+  {
+    "title": "DEMO 2027 entry requirements",
+    "content": "DEMO University MSc Analytics 2027 entry requirements include academic and language evidence.",
+    "university": "DEMO University", "programme": "MSc Analytics", "country": "United Kingdom",
+    "degree": "MSc", "intake": "2027", "document_type": "entry_requirements",
+    "source_url": "", "source_type": "manual", "retrieved_at": "2026-08-01", "language": "en"
+  },
+  {
+    "title": "DEMO 2028 entry requirements",
+    "content": "DEMO University MSc Analytics 2028 entry requirements are a separate DEMO intake record.",
+    "university": "DEMO University", "programme": "MSc Analytics", "country": "United Kingdom",
+    "degree": "MSc", "intake": "2028", "document_type": "entry_requirements",
+    "source_url": "", "source_type": "manual", "retrieved_at": "2026-08-01", "language": "en"
+  },
+  {
+    "title": "DEMO curriculum",
+    "content": "DEMO Analytics curriculum covers statistics, data modelling and a capstone project.",
+    "university": "DEMO University", "programme": "MSc Analytics", "country": "United Kingdom",
+    "degree": "MSc", "intake": "general", "document_type": "curriculum",
+    "source_url": "", "source_type": "manual", "retrieved_at": "2026-08-01", "language": "en"
+  },
+  {
+    "title": "DEMO Other University requirements",
+    "content": "DEMO Other University MSc Business Analysis 2027 entry requirements.",
+    "university": "DEMO Other University", "programme": "MSc Business Analysis", "country": "United Kingdom",
+    "degree": "MSc", "intake": "2027", "document_type": "entry_requirements",
+    "source_url": "", "source_type": "manual", "retrieved_at": "2026-08-01", "language": "en"
+  },
+  {
+    "title": "DEMO government visa guidance",
+    "content": "DEMO government student visa guidance advises applicants to verify current rules before applying.",
+    "university": "", "programme": "", "country": "United Kingdom", "degree": "",
+    "intake": "general", "document_type": "visa", "source_url": "https://example.com/demo/visa",
+    "source_type": "government", "retrieved_at": "2026-08-01", "language": "en"
+  }
+]

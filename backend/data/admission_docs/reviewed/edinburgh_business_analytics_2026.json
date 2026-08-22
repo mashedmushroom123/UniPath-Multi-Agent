@@ -1,0 +1,38 @@
+[
+  {
+    "fixture_key": "edinburgh_ba_2026_overview",
+    "title": "The University of Edinburgh Business Analytics MSc programme overview",
+    "content": "The University of Edinburgh Business Analytics MSc is an on-campus, full-time programme for 2026 entry. It starts in September 2026, runs for one academic year, and develops analytical skills by combining theoretical knowledge with practical application. The programme is delivered by the Business School.",
+    "university": "The University of Edinburgh", "programme": "Business Analytics MSc",
+    "country": "United Kingdom", "degree": "Master", "intake": "2026", "document_type": "programme_overview",
+    "source_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/929-business-analytics", "source_type": "official",
+    "retrieved_at": "2026-08-22", "language": "en"
+  },
+  {
+    "fixture_key": "edinburgh_ba_2026_entry",
+    "title": "The University of Edinburgh Business Analytics MSc entry requirements",
+    "content": "For 2026-27 entry, applicants need a UK 2:1 honours degree or international equivalent in a relevant quantitative area. The official page lists management science, operational research, statistics, econometrics, mathematics, physics, computer science, engineering, and quantitatively focused business and management. Background in linear algebra, calculus, probability, statistics and programming is preferred. Relevant work experience can support an applicant with an unrelated degree. Admission is competitive and meeting minimum requirements does not guarantee an offer.",
+    "university": "The University of Edinburgh", "programme": "Business Analytics MSc",
+    "country": "United Kingdom", "degree": "Master", "intake": "2026", "document_type": "entry_requirements",
+    "source_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/929-business-analytics", "source_type": "official",
+    "retrieved_at": "2026-08-22", "language": "en"
+  },
+  {
+    "fixture_key": "edinburgh_ba_2026_language",
+    "title": "The University of Edinburgh Business Analytics MSc language requirements",
+    "content": "For the published 2026-27 requirements, IELTS Academic requires 7.0 overall with at least 6.0 in each component. IELTS One Skill Retake is not accepted. The official page also lists other accepted tests and states that IELTS and TOEFL results must be no more than two years old on the first day of the programme start month.",
+    "university": "The University of Edinburgh", "programme": "Business Analytics MSc",
+    "country": "United Kingdom", "degree": "Master", "intake": "2026", "document_type": "language_requirements",
+    "source_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/929-business-analytics", "source_type": "official",
+    "retrieved_at": "2026-08-22", "language": "en"
+  },
+  {
+    "fixture_key": "edinburgh_ba_2026_curriculum",
+    "title": "The University of Edinburgh Business Analytics MSc curriculum",
+    "content": "The 2026-27 programme structure lists four Semester 1 compulsory courses: Predictive Analytics and Modelling of Data, Prescriptive Analytics with Mathematical Programming, Principles of Data Analytics, and Python Programming. Students then choose option courses and complete an MSc dissertation from June to August. The Business School states that courses are under academic review and option availability can change.",
+    "university": "The University of Edinburgh", "programme": "Business Analytics MSc",
+    "country": "United Kingdom", "degree": "Master", "intake": "2026", "document_type": "curriculum",
+    "source_url": "https://www.business-school.ed.ac.uk/msc/business-analytics/overview/programme-structure", "source_type": "official",
+    "retrieved_at": "2026-08-22", "language": "en"
+  }
+]

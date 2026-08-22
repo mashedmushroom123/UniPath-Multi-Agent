@@ -1,0 +1,14 @@
+{
+  "title": "DEMO Northbridge University MSc Data Strategy",
+  "content": "仅用于 UniPath 知识库功能测试，不代表任何真实院校要求。\n\n# DEMO Requirements\n- Test item one\n- Test item two",
+  "university": "DEMO Northbridge University",
+  "programme": "MSc Data Strategy",
+  "country": "Test Country",
+  "degree": "Master",
+  "intake": "2027",
+  "document_type": "entry_requirements",
+  "source_url": "",
+  "source_type": "manual",
+  "retrieved_at": "2026-08-16",
+  "language": "zh"
+}
